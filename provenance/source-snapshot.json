@@ -1,0 +1,415 @@
+{
+  "source_repository": "https://github.com/soursop-robotics/repoch-cookbook",
+  "source_base_commit": "0bbbc51b9855a5b6081c7d577d6102b5b4df5409",
+  "snapshot_includes_local_modifications": true,
+  "copied_runtime_files": [
+    {
+      "source": "Makefile",
+      "published": "runtime/Makefile",
+      "sha256": "1d763509023a3811f93a228d2984e6b855982283a9d252ad67b89d070c88858a"
+    },
+    {
+      "source": "README.md",
+      "published": "runtime/UPSTREAM_README.md",
+      "sha256": "12a03a8b4b78c4258c130cd91d236f3b0ad6773fad0a6f1329aeb9468aea1528"
+    },
+    {
+      "source": "config/Makefile.local.example",
+      "published": "runtime/config/Makefile.local.example",
+      "sha256": "7c87435e7c3c0985bce3e6ce082fe36a2b00acaddb6f5f15bf2d69176255ec07"
+    },
+    {
+      "source": "guides/flux3_inference.md",
+      "published": "runtime/guides/UPSTREAM_flux3_inference.md",
+      "sha256": "a5f8e73ca850705cc6383bed139f7efe3bc91d7e28b523cad20049f931836eb6"
+    },
+    {
+      "source": "guides/so100_clock_handling.md",
+      "published": "runtime/guides/so100_clock_handling.md",
+      "sha256": "0e7f79d14bbf4169692db69b31db0bb2a4e009670055f596d895e7d798a68144"
+    },
+    {
+      "source": "guides/so100_flux3_diagnostic_runs.md",
+      "published": "runtime/guides/so100_flux3_diagnostic_runs.md",
+      "sha256": "eb0994b2aa898dc675c8ae098d1f236db4ab35739f08ac4a9eda36179af52c2d"
+    },
+    {
+      "source": "guides/so101_setup.md",
+      "published": "runtime/guides/so101_setup.md",
+      "sha256": "b07ccb8d590b1a76454a259c0e3840367ad7da06fe60b247a5d22d8739a50086"
+    },
+    {
+      "source": "pyproject.toml",
+      "published": "runtime/pyproject.toml",
+      "sha256": "5ae454b3e9d0eaf90e59568e154e226ad03d6061dd7b26be8c1484eb3b886efb"
+    },
+    {
+      "source": "scripts/modal/README.md",
+      "published": "runtime/scripts/modal/UPSTREAM_MODAL_README.md",
+      "sha256": "8787d8939280649200d50480d93c9dfc8d8252b9f7da1ef188d46d5d7899d719"
+    },
+    {
+      "source": "scripts/modal/_common.py",
+      "published": "runtime/scripts/modal/_common.py",
+      "sha256": "1dca156608b8ee633ba001c7f3b16c1f9c07680eb9f96e8573caa157ced0f47e"
+    },
+    {
+      "source": "scripts/modal/entrypoint.sh",
+      "published": "runtime/scripts/modal/entrypoint.sh",
+      "sha256": "c66798e74a9494d9680e9eecb4d64460804954a121df4c909c71ab4a7a547897"
+    },
+    {
+      "source": "scripts/modal/inference.py",
+      "published": "runtime/scripts/modal/inference.py",
+      "sha256": "a07ab618746119779bda82c163090071473fc00edcb1e8b02f4d9c8ef7529ed9"
+    },
+    {
+      "source": "scripts/modal/inference_cloud.py",
+      "published": "runtime/scripts/modal/inference_cloud.py",
+      "sha256": "9d3406b77e033fa8fc0dde7459f8129c3d7eec0e9f3edf3850cfaefbc9392c18"
+    },
+    {
+      "source": "scripts/modal/replay.py",
+      "published": "runtime/scripts/modal/replay.py",
+      "sha256": "16978f0e37647a3dc81bea1627dc5e8f99350eeed355afbddaea9b7fa9da9e1b"
+    },
+    {
+      "source": "scripts/modal/run_so100_diagnostic.sh",
+      "published": "runtime/scripts/modal/run_so100_diagnostic.sh",
+      "sha256": "0fca86456d2c8f1574f4e65db541caf7dcaa4ee7ab2e6d4381e6e9bc063f00ad"
+    },
+    {
+      "source": "scripts/modal/stream_train.py",
+      "published": "runtime/scripts/modal/stream_train.py",
+      "sha256": "bb6939022b97f872b20462aa49d927842ce904ac50b27e55321f94a018df549c"
+    },
+    {
+      "source": "scripts/so101/check_calibration.py",
+      "published": "runtime/scripts/so101/check_calibration.py",
+      "sha256": "294e1d63f3455fd2686dabc8ee6300f565611b110088dcc86e9a0cf6187ca43b"
+    },
+    {
+      "source": "scripts/so101/connect_inference.py",
+      "published": "runtime/scripts/so101/connect_inference.py",
+      "sha256": "5938ce5770f497a9eba4ff5a79edcd3384a3c58366f5bdd378e3fae3fa89dd5f"
+    },
+    {
+      "source": "scripts/so101/connect_leader.py",
+      "published": "runtime/scripts/so101/connect_leader.py",
+      "sha256": "5fed54a47472b5c0e650441963459f837722e47abad1da8ab0acb4043d776469"
+    },
+    {
+      "source": "scripts/so101/replay.py",
+      "published": "runtime/scripts/so101/replay.py",
+      "sha256": "af555dd9508f9bf856ebf879f92fe146ee267b6243e832f00124d94b9e906e94"
+    },
+    {
+      "source": "scripts/so101/run_so100_diagnostic_follower.sh",
+      "published": "runtime/scripts/so101/run_so100_diagnostic_follower.sh",
+      "sha256": "65d0a317d5abe232425c359befec890e9b72325dfc8eb87e878beb11a7eda32e"
+    },
+    {
+      "source": "scripts/so101/teleop.py",
+      "published": "runtime/scripts/so101/teleop.py",
+      "sha256": "af06cd3e63793c5a8f819137a7efd11199add2745223b9b8354bb8458c42a684"
+    },
+    {
+      "source": "src/repoch_cookbook/__init__.py",
+      "published": "runtime/src/repoch_cookbook/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/repoch_cookbook/calibration.py",
+      "published": "runtime/src/repoch_cookbook/calibration.py",
+      "sha256": "1067fcce21137b21a634d81d91284078cba1e5798f93c5a8ced553c6bc03acf4"
+    },
+    {
+      "source": "src/repoch_cookbook/cameras/__init__.py",
+      "published": "runtime/src/repoch_cookbook/cameras/__init__.py",
+      "sha256": "e64815f4b28ae9dc795d5b86182998cfbe9de2ce8995551dc0ecda2825100ba5"
+    },
+    {
+      "source": "src/repoch_cookbook/cameras/opencv.py",
+      "published": "runtime/src/repoch_cookbook/cameras/opencv.py",
+      "sha256": "e0021acc7df6735dfb51f45b917f0337776d5bd8c49c2f7c978e835052acc175"
+    },
+    {
+      "source": "src/repoch_cookbook/controllers/__init__.py",
+      "published": "runtime/src/repoch_cookbook/controllers/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/repoch_cookbook/controllers/dk1/__init__.py",
+      "published": "runtime/src/repoch_cookbook/controllers/dk1/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/repoch_cookbook/controllers/dk1/leader.py",
+      "published": "runtime/src/repoch_cookbook/controllers/dk1/leader.py",
+      "sha256": "8b81a6e8fe68fe4cfccd4a3cfcd3663f6e760c38fc3e23356654a08586e156fc"
+    },
+    {
+      "source": "src/repoch_cookbook/controllers/flux3.py",
+      "published": "runtime/src/repoch_cookbook/controllers/flux3.py",
+      "sha256": "dbc72a70afafec8172915fce792b964f67901dea16023e8048cbb607d0a85271"
+    },
+    {
+      "source": "src/repoch_cookbook/controllers/inference.py",
+      "published": "runtime/src/repoch_cookbook/controllers/inference.py",
+      "sha256": "58ae689f21e9beeea54389fcbb8561ac7587a86577e671ce9f09507c1bd0d488"
+    },
+    {
+      "source": "src/repoch_cookbook/controllers/inference_chunks.py",
+      "published": "runtime/src/repoch_cookbook/controllers/inference_chunks.py",
+      "sha256": "c79b70a266858ca9d46a9c22fcb1c03ea941b18354cd8730d30ce6b36fb51798"
+    },
+    {
+      "source": "src/repoch_cookbook/controllers/observation_history.py",
+      "published": "runtime/src/repoch_cookbook/controllers/observation_history.py",
+      "sha256": "6e5a25bc39793214f7bde741fa785d0175d031277c59bbd6112a12ef24a0553e"
+    },
+    {
+      "source": "src/repoch_cookbook/controllers/repoch_leader/__init__.py",
+      "published": "runtime/src/repoch_cookbook/controllers/repoch_leader/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/repoch_cookbook/controllers/repoch_leader/arm.py",
+      "published": "runtime/src/repoch_cookbook/controllers/repoch_leader/arm.py",
+      "sha256": "4199c5085a14297763b0179adbf8e1eab75d1c09090657b91462bc9bd16296aa"
+    },
+    {
+      "source": "src/repoch_cookbook/controllers/repoch_leader/leader.py",
+      "published": "runtime/src/repoch_cookbook/controllers/repoch_leader/leader.py",
+      "sha256": "4fed2e57490af75fc00f41c755d95ff4cedf89903b0fb6e04fb98e107564d7b7"
+    },
+    {
+      "source": "src/repoch_cookbook/controllers/repoch_leader/session_controls.py",
+      "published": "runtime/src/repoch_cookbook/controllers/repoch_leader/session_controls.py",
+      "sha256": "dcdcfa8948530970c0021f50930c9cb37edccdfb52a2df701ecea6fe6a5db3d9"
+    },
+    {
+      "source": "src/repoch_cookbook/controllers/so101/__init__.py",
+      "published": "runtime/src/repoch_cookbook/controllers/so101/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/repoch_cookbook/controllers/so101/leader.py",
+      "published": "runtime/src/repoch_cookbook/controllers/so101/leader.py",
+      "sha256": "f2c3265d5314f5c2082b4663892590379de18734a970eef2d22348ddb5f34518"
+    },
+    {
+      "source": "src/repoch_cookbook/controllers/so101/replay.py",
+      "published": "runtime/src/repoch_cookbook/controllers/so101/replay.py",
+      "sha256": "a9aee8b1aa90a54b1b85eeee34f5df692e2f865a4f02a535cade28709737d694"
+    },
+    {
+      "source": "src/repoch_cookbook/controllers/wxai/__init__.py",
+      "published": "runtime/src/repoch_cookbook/controllers/wxai/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/repoch_cookbook/controllers/wxai/leader.py",
+      "published": "runtime/src/repoch_cookbook/controllers/wxai/leader.py",
+      "sha256": "c66689907402be25194c7f84d070775d879cad970032243d9b7c7099d0e15cc3"
+    },
+    {
+      "source": "src/repoch_cookbook/diagnostics.py",
+      "published": "runtime/src/repoch_cookbook/diagnostics.py",
+      "sha256": "5f497fd55cf136c1a20f9cb4eed00a7183443a6034939e39ed89945321985387"
+    },
+    {
+      "source": "src/repoch_cookbook/drivers/__init__.py",
+      "published": "runtime/src/repoch_cookbook/drivers/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/repoch_cookbook/drivers/dm_can/__init__.py",
+      "published": "runtime/src/repoch_cookbook/drivers/dm_can/__init__.py",
+      "sha256": "f5eecb105f3427e198e5b9c82ab16bbb7d1aceafbebf5de6a0b16e5c0a8e583a"
+    },
+    {
+      "source": "src/repoch_cookbook/drivers/dm_can/dm_can.py",
+      "published": "runtime/src/repoch_cookbook/drivers/dm_can/dm_can.py",
+      "sha256": "3286b682a38a7df97ccef680680ec1f689b9fec1f948e3b0bdc47a466bf40d8f"
+    },
+    {
+      "source": "src/repoch_cookbook/drivers/dynamixel_bus.py",
+      "published": "runtime/src/repoch_cookbook/drivers/dynamixel_bus.py",
+      "sha256": "20fa5258b12d9f4d03030fe638309a9cdfef828a5798bca94aca098b9018c072"
+    },
+    {
+      "source": "src/repoch_cookbook/drivers/trossen.py",
+      "published": "runtime/src/repoch_cookbook/drivers/trossen.py",
+      "sha256": "52110744c66bd3bf14c33aefc7226f8b6661723f39c1b775558565745c4b119d"
+    },
+    {
+      "source": "src/repoch_cookbook/robots/__init__.py",
+      "published": "runtime/src/repoch_cookbook/robots/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/repoch_cookbook/robots/chunk_player.py",
+      "published": "runtime/src/repoch_cookbook/robots/chunk_player.py",
+      "sha256": "49001e3ba7d71afb3b794b072c53755f907ced1df5316cb54b7ddf5f4df05492"
+    },
+    {
+      "source": "src/repoch_cookbook/robots/dk1/__init__.py",
+      "published": "runtime/src/repoch_cookbook/robots/dk1/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/repoch_cookbook/robots/dk1/follower.py",
+      "published": "runtime/src/repoch_cookbook/robots/dk1/follower.py",
+      "sha256": "d6a7423b407d9b916ab1147e4fc49a30640ca3256481955e9e7699997756f1d4"
+    },
+    {
+      "source": "src/repoch_cookbook/robots/joint_limits.py",
+      "published": "runtime/src/repoch_cookbook/robots/joint_limits.py",
+      "sha256": "0a05ddc5d6f102f675a55fe5592c0d9af774687b9e2241183cfe3454bc7626f0"
+    },
+    {
+      "source": "src/repoch_cookbook/robots/maniskill/__init__.py",
+      "published": "runtime/src/repoch_cookbook/robots/maniskill/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/repoch_cookbook/robots/maniskill/pick_cube.py",
+      "published": "runtime/src/repoch_cookbook/robots/maniskill/pick_cube.py",
+      "sha256": "eeced5a4d9d0627cb5a3a233853db2909e2006c95acb793520548718a7be93f5"
+    },
+    {
+      "source": "src/repoch_cookbook/robots/mujoco/__init__.py",
+      "published": "runtime/src/repoch_cookbook/robots/mujoco/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/repoch_cookbook/robots/mujoco/pick_cube.py",
+      "published": "runtime/src/repoch_cookbook/robots/mujoco/pick_cube.py",
+      "sha256": "cdf19b585784338ba98cb36b2b858bbef6686d48e6cd5aa3c0ee58a1cbcdfc3e"
+    },
+    {
+      "source": "src/repoch_cookbook/robots/repoch_follower/__init__.py",
+      "published": "runtime/src/repoch_cookbook/robots/repoch_follower/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/repoch_cookbook/robots/repoch_follower/arm.py",
+      "published": "runtime/src/repoch_cookbook/robots/repoch_follower/arm.py",
+      "sha256": "4c65b34fe8f48f97bddae85fdf29ec8828bd8254b1b47a2b138ac63f98b1ea94"
+    },
+    {
+      "source": "src/repoch_cookbook/robots/repoch_follower/follower.py",
+      "published": "runtime/src/repoch_cookbook/robots/repoch_follower/follower.py",
+      "sha256": "7a27d307e96e4aa8abddc386247430c07770a927de4f8fff60bd5916edc32888"
+    },
+    {
+      "source": "src/repoch_cookbook/robots/so101/__init__.py",
+      "published": "runtime/src/repoch_cookbook/robots/so101/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/repoch_cookbook/robots/so101/follower.py",
+      "published": "runtime/src/repoch_cookbook/robots/so101/follower.py",
+      "sha256": "90e256513d8fe392db7b58be1cd41f5f66c05ce0aa110fcb52f4dc33f86178bc"
+    },
+    {
+      "source": "src/repoch_cookbook/robots/wxai/__init__.py",
+      "published": "runtime/src/repoch_cookbook/robots/wxai/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/repoch_cookbook/robots/wxai/follower.py",
+      "published": "runtime/src/repoch_cookbook/robots/wxai/follower.py",
+      "sha256": "5a8ffc2f5c39aadbe03e820bb6ef3fac4e02b9267d1dae58535a0755b234aa42"
+    },
+    {
+      "source": "src/repoch_cookbook/training/__init__.py",
+      "published": "runtime/src/repoch_cookbook/training/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/repoch_cookbook/training/_util.py",
+      "published": "runtime/src/repoch_cookbook/training/_util.py",
+      "sha256": "47423293ccfa8c75a9a6f4a44493b3791b6b6c7f5beb60828926d6cb154e19e1"
+    },
+    {
+      "source": "src/repoch_cookbook/training/lerobot_adapter.py",
+      "published": "runtime/src/repoch_cookbook/training/lerobot_adapter.py",
+      "sha256": "b85aa0392186db21ce5b33659a7abd4a08ec129fd7f6ad4bb12c15d44fb156ba"
+    },
+    {
+      "source": "src/repoch_cookbook/training/stream_lerobot_train.py",
+      "published": "runtime/src/repoch_cookbook/training/stream_lerobot_train.py",
+      "sha256": "c5068c2a0edbf9b7bb3cb5dc622aa63ab5ad0202a1245a72d9ff78c441176c02"
+    },
+    {
+      "source": "src/repoch_cookbook/training/stream_train.py",
+      "published": "runtime/src/repoch_cookbook/training/stream_train.py",
+      "sha256": "e0b1b66646e3196e92e8280d16659647049a331220e458c04124c5d0a773b97b"
+    },
+    {
+      "source": "src/repoch_cookbook/training/train.py",
+      "published": "runtime/src/repoch_cookbook/training/train.py",
+      "sha256": "c96d19785274ebd820c80c631cbc0186a2b5655e3012352e2804fb7993cd78cd"
+    },
+    {
+      "source": "src/repoch_cookbook/utils.py",
+      "published": "runtime/src/repoch_cookbook/utils.py",
+      "sha256": "99da249e7f8261001c235618f52b4681929ff38469f97e8202bdcf9f35bcc217"
+    },
+    {
+      "source": "tests/test_chunk_player.py",
+      "published": "runtime/tests/test_chunk_player.py",
+      "sha256": "7686b24c97bd0f9049046a11b8ba58bbc8ecf5f9ba75d0427c73cadeea515373"
+    },
+    {
+      "source": "tests/test_diagnostics.py",
+      "published": "runtime/tests/test_diagnostics.py",
+      "sha256": "dd9bd1da1b677afe88b3d7be2bbfa04262eaffbcc64437e5f01237a8ec250525"
+    },
+    {
+      "source": "tests/test_flux3.py",
+      "published": "runtime/tests/test_flux3.py",
+      "sha256": "139e35370ea9456b832411f8a4b0e5e601b79c889e6a553b7131d42bbf3dfe1b"
+    },
+    {
+      "source": "tests/test_inference_chunks.py",
+      "published": "runtime/tests/test_inference_chunks.py",
+      "sha256": "cefddac3e12fece06c16c69b0a5ee35b44472fe906291649aab9345ed636d510"
+    },
+    {
+      "source": "tests/test_inference_controller.py",
+      "published": "runtime/tests/test_inference_controller.py",
+      "sha256": "a14a20188a69d3954c60dd55a96b8c877309e5fdcd61814d8e949e7494d7f681"
+    },
+    {
+      "source": "tests/test_modal_diagnostics.py",
+      "published": "runtime/tests/test_modal_diagnostics.py",
+      "sha256": "e6512d9c6316c67c5948c48eb25a388e566701c38b5ca5d1d3945c579e100652"
+    },
+    {
+      "source": "tests/test_native_diagnostics.py",
+      "published": "runtime/tests/test_native_diagnostics.py",
+      "sha256": "220919adbf0483c393a70148929f32aa3d1ce5a2dc20f710dbb59031811c5909"
+    },
+    {
+      "source": "tests/test_observation_history.py",
+      "published": "runtime/tests/test_observation_history.py",
+      "sha256": "2370fad2019edea2753591ede5b5b8bc62d1230a9d48fe224d45c1bb1f1098db"
+    },
+    {
+      "source": "tests/test_so101_follower.py",
+      "published": "runtime/tests/test_so101_follower.py",
+      "sha256": "f486de017b58cc6c13f289d949b7909b7b2e0a0f5c97a20c5580e8299039ab52"
+    },
+    {
+      "source": "uv.lock",
+      "published": "runtime/uv.lock",
+      "sha256": "69bfbcd1b0a2a44f7c1009e4b22880e7fb40ec4976283f0c43842a71f5bc7988"
+    }
+  ],
+  "calibration_backup_date": "2026-12-17",
+  "working_checkpoint_reported_by_operator": "step-009500",
+  "weights_included": false
+}

@@ -1,0 +1,17 @@
+{
+  "source_snapshot_hashes_match": true,
+  "python_syntax_valid": true,
+  "model_and_dataset_payloads_excluded": true,
+  "secret_pattern_scan_passed": true,
+  "calibration_backup_checksums_valid": true,
+  "new_documentation_relative_links_valid": true,
+  "source_files_verified": 81,
+  "cpu_test_result": {
+    "passed": 116,
+    "skipped": 4,
+    "failed": 0
+  },
+  "live_inference_started": false,
+  "robot_motion_commanded": false,
+  "public_repository": "samisaliveagain/so100-flux3-inference"
+}

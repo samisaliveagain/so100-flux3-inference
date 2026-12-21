@@ -1,0 +1,91 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "repoch-cookbook"
+version = "0.1.0"
+description = "Repoch robot cookbook and examples"
+license = "LicenseRef-Proprietary"
+# torch 2.8 (pinned below) ships no Python 3.14 wheels; uncapped, uv cannot lock the tree.
+requires-python = ">=3.10,<3.14"
+# Everything a Makefile target needs is a core dependency: ``uv run`` syncs the venv to
+# the locked core, so an optional extra would be uninstalled by the next target. Only the
+# simulators stay optional (heavy, and never needed on a robot host).
+dependencies = [
+  "repoch-client[train]",
+  # Direct so [tool.uv.sources] can route it to the Repoch index (sources only apply to
+  # direct dependencies); repoch-client's own requirement sets the version.
+  "repoch-zenoh",
+  "numpy",
+  "opencv-python",
+  "lerobot[feetech]==0.4.4",
+  "torch==2.8.0",
+  "torchvision==0.23.0",
+  "dynamixel-sdk>=3.7.31",
+  "pyserial",
+  "trossen-arm>=1.9.1",
+  "ikpy>=3.3",
+  "nicegui>=2.0",
+  "modal>=1.6.3,<1.7",
+]
+
+[project.optional-dependencies]
+maniskill = ["mani-skill>=3.0.0b0"]
+mujoco = ["mujoco>=3.0.0"]
+
+# repoch-client and repoch-zenoh come from the account-gated Repoch index; uv reads the
+# credential from ~/.netrc (`repoch login --configure-index`, or an install key from the
+# app's Settings) or from UV_INDEX_REPOCH_USERNAME / UV_INDEX_REPOCH_PASSWORD.
+# PyTorch is the CUDA 12.8 build (required for RTX 5070 Ti / Blackwell sm_120).
+[tool.uv.sources]
+repoch-client = { index = "repoch" }
+repoch-zenoh = { index = "repoch" }
+torch = [{ index = "pytorch-cu128", marker = "sys_platform != 'darwin'" }]
+torchvision = [{ index = "pytorch-cu128", marker = "sys_platform != 'darwin'" }]
+
+[[tool.uv.index]]
+name = "repoch"
+url = "https://app.repoch.com/api/pypi/simple/"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[project.scripts]
+repoch-dk1-leader = "repoch_cookbook.controllers.dk1.leader:main"
+repoch-dk1-follower = "repoch_cookbook.robots.dk1.follower:main"
+repoch-so101-leader = "repoch_cookbook.controllers.so101.leader:main"
+repoch-so101-follower = "repoch_cookbook.robots.so101.follower:main"
+repoch-leader = "repoch_cookbook.controllers.repoch_leader.leader:main"
+repoch-follower = "repoch_cookbook.robots.repoch_follower.follower:main"
+repoch-so101-replay = "repoch_cookbook.controllers.so101.replay:main"
+repoch-wxai-follower = "repoch_cookbook.robots.wxai.follower:main"
+repoch-wxai-leader = "repoch_cookbook.controllers.wxai.leader:main"
+repoch-inference = "repoch_cookbook.controllers.inference:main"
+repoch-train = "repoch_cookbook.training.train:main"
+repoch-stream-train = "repoch_cookbook.training.stream_train:main"
+repoch-stream-lerobot-train = "repoch_cookbook.training.stream_lerobot_train:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/repoch_cookbook"]
+
+# Override lerobot's torch<2.8.0 constraint to support PyTorch 2.8+ with CUDA 12.8
+[tool.uv]
+# The platforms that have both a repoch-zenoh wheel on the Repoch index and a torch build
+# (the CUDA index has no Linux aarch64 wheels).
+environments = [
+  "sys_platform == 'darwin' and platform_machine == 'arm64'",
+  "sys_platform == 'linux' and platform_machine == 'x86_64'",
+]
+prerelease = "allow"
+override-dependencies = [
+  "triton ; platform_machine != 'aarch64' and platform_machine != 'arm64'",
+  "torch==2.8.0",
+  "torchvision==0.23.0",
+  "numpy<2",
+  "gymnasium==0.29.1",
+  "mplib>=0.2.0",
+]

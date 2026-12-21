@@ -1,0 +1,8 @@
+{
+  "mode": "live_read_only_register_inspection",
+  "hardware_read": true,
+  "serial_device_present": true,
+  "laptop_calibration_sha256": "bd24a0e35aff74af0ea4fccb34e7b1e310a16c3cdd9b44eae23be4ac72c58782"
+}
+Laptop matches motor calibration: True
+Snapshot: /home/samyak/repoch-cookbook/.codex/backups/so100-calibration-20261217T170527Z/fresh-motor-snapshot/snapshot.json

@@ -1,0 +1,14 @@
+{
+  "manufacturer": "ASUSTeK COMPUTER INC.",
+  "model": "ASUS TUF Gaming A14 FA401UU_FA401UU",
+  "memory_bytes": 16422875136,
+  "processor": [
+    "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics"
+  ],
+  "graphics": [
+    "AMD Radeon 780M Graphics",
+    "NVIDIA GeForce RTX 4050 Laptop GPU"
+  ],
+  "os": "Microsoft Windows 11 Home Single Language",
+  "os_version": "10.0.26300"
+}

@@ -1,0 +1,14 @@
+{
+  "enabled": false,
+  "apply_seq": null,
+  "bias_deg": {
+    "shoulder_pan.pos": 0.0,
+    "shoulder_lift.pos": 0.0,
+    "elbow_flex.pos": 0.0,
+    "wrist_flex.pos": 0.0,
+    "wrist_roll.pos": 0.0
+  },
+  "max_abs_bias_deg": 5.0,
+  "ramp_steps": 6,
+  "note": "Template only. No correction fitted or validated from the two comparisons. Gripper and follower limits are unchanged. The 5-degree cap is an explicit experiment restriction, not a certified safe travel range."
+}

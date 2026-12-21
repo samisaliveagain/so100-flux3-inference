@@ -1,0 +1,96 @@
+{
+  "captured_at_utc": "2026-12-17T17:05:44.499934+00:00",
+  "laptop_calibration_path": "/home/samyak/.cache/huggingface/lerobot/calibration/robots/so_follower/my_follower.json",
+  "laptop_calibration_sha256": "bd24a0e35aff74af0ea4fccb34e7b1e310a16c3cdd9b44eae23be4ac72c58782",
+  "port": "/dev/serial/by-id/usb-1a86_USB_Single_Serial_575E003250-if00",
+  "serial_device_present": true,
+  "hardware_read": true,
+  "motor_writes_allowed": false,
+  "motor_command_sent": false,
+  "mode": "live_read_only_register_inspection",
+  "calibration": {
+    "shoulder_pan": {
+      "id": 1,
+      "drive_mode": 0,
+      "homing_offset": -199,
+      "range_min": 871,
+      "range_max": 3257
+    },
+    "shoulder_lift": {
+      "id": 2,
+      "drive_mode": 0,
+      "homing_offset": 278,
+      "range_min": 859,
+      "range_max": 3170
+    },
+    "elbow_flex": {
+      "id": 3,
+      "drive_mode": 0,
+      "homing_offset": -52,
+      "range_min": 917,
+      "range_max": 3161
+    },
+    "wrist_flex": {
+      "id": 4,
+      "drive_mode": 0,
+      "homing_offset": -94,
+      "range_min": 796,
+      "range_max": 3212
+    },
+    "wrist_roll": {
+      "id": 5,
+      "drive_mode": 0,
+      "homing_offset": 52,
+      "range_min": 0,
+      "range_max": 4095
+    },
+    "gripper": {
+      "id": 6,
+      "drive_mode": 0,
+      "homing_offset": -50,
+      "range_min": 1916,
+      "range_max": 3399
+    }
+  },
+  "raw_positions": {
+    "shoulder_pan": 2124,
+    "shoulder_lift": 871,
+    "elbow_flex": 3155,
+    "wrist_flex": 2944,
+    "wrist_roll": 2112,
+    "gripper": 2156
+  },
+  "raw_goals": {
+    "shoulder_pan": 1600,
+    "shoulder_lift": 2375,
+    "elbow_flex": 1261,
+    "wrist_flex": 3023,
+    "wrist_roll": 1799,
+    "gripper": 2161
+  },
+  "torque_before": {
+    "shoulder_pan": 0,
+    "shoulder_lift": 0,
+    "elbow_flex": 0,
+    "wrist_flex": 0,
+    "wrist_roll": 0,
+    "gripper": 0
+  },
+  "torque_after": {
+    "shoulder_pan": 0,
+    "shoulder_lift": 0,
+    "elbow_flex": 0,
+    "wrist_flex": 0,
+    "wrist_roll": 0,
+    "gripper": 0
+  },
+  "differences": {
+    "shoulder_pan": {},
+    "shoulder_lift": {},
+    "elbow_flex": {},
+    "wrist_flex": {},
+    "wrist_roll": {},
+    "gripper": {}
+  },
+  "laptop_matches_motors": true
+}

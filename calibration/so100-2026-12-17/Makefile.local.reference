@@ -1,0 +1,13 @@
+# Local SO-100 follower settings for the FLUX 3 inference worktree.
+# Uses the existing LeRobot calibration at
+# ~/.cache/huggingface/lerobot/calibration/robots/so_follower/my_follower.json.
+export REPOCH__SERVER_HOST = app.repoch.com
+export REPOCH__SERVER_PORT = 443
+export REPOCH__WORKSPACE = Repoch
+SO101_FOLLOWER_PORT = /dev/serial/by-id/usb-1a86_USB_Single_Serial_575E003250-if00
+SO101_ID = my_follower
+SO101_ROBOT_NAME = so101
+SO101_INFERENCE_NAME = modal_inference
+SO101_CAMERAS = {"scene":{"index_or_path":"/dev/v4l/by-id/usb-Sonix_Technology_Co.__Ltd._USB_2.0_Camera_SN0001-video-index0","width":640,"height":480,"fps":30,"fourcc":"MJPG"},"wrist":{"index_or_path":"/dev/v4l/by-id/usb-Generic_USB_Camera_200901010001-video-index0","width":640,"height":480,"fps":30,"fourcc":"MJPG"}}
+SO101_FOLLOWER_FLAGS = --robot-name $(SO101_ROBOT_NAME) --hz 30 --chunk-start arrival --max-chunk-age 5 --max-step 15
+SO101_CONNECT_FLAGS = --chunks --cameras scene,wrist

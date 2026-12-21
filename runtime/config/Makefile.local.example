@@ -1,0 +1,74 @@
+# Machine-specific configuration — copy to the project root as Makefile.local:
+#   cp config/Makefile.local.example Makefile.local
+# Makefile.local is git-ignored so your config stays local.
+
+# ─── SO101 ───────────────────────────────────────────────────────────────────
+SO101_LEADER_PORT   = /dev/ttyUSB0
+SO101_FOLLOWER_PORT = /dev/ttyUSB1
+SO101_ID            = my_so101
+SO101_LEADER_NAME   = so101_leader
+SO101_ROBOT_NAME    = so101
+SO101_INFERENCE_NAME = so101_inference
+SO101_CAMERAS       = {"wrist": {"index_or_path": 0}}
+# More flags for `make so101-follower` and `make so101-connect-inference`, e.g. to play
+# whole action chunks from a policy slower than the chunks it predicts (FLUX 3):
+# SO101_FOLLOWER_FLAGS = --chunk-start arrival
+# SO101_CONNECT_FLAGS  = --chunks --cameras scene,wrist
+
+# ─── Repoch Leader (leader arm + Repoch Handle) ──────────────────────────────
+REPOCH_LEADER_PORT  = /dev/ttyACM0
+REPOCH_LEADER_ID    = my_leader
+
+# ─── Repoch Follower ─────────────────────────────────────────────────────────
+REPOCH_FOLLOWER_PORT    = /dev/ttyACM1
+REPOCH_FOLLOWER_ID      = my_follower
+REPOCH_FOLLOWER_CAMERAS = {"wrist": {"index_or_path": 0}}
+
+# ─── WXAI ────────────────────────────────────────────────────────────────────
+WXAI_LEFT_FOLLOWER_IP  = 192.168.1.100
+WXAI_RIGHT_FOLLOWER_IP = 192.168.1.101
+WXAI_LEFT_LEADER_IP    = 192.168.1.102
+WXAI_RIGHT_LEADER_IP   = 192.168.1.103
+WXAI_ROBOT_NAME        = wxai
+WXAI_LEADER_NAME       = wxai_leader
+WXAI_LEFT_CAMERAS      = {"wrist": {"index_or_path": 0}}
+WXAI_RIGHT_CAMERAS     = {"wrist": {"index_or_path": 2}}
+WXAI_SHARED_CAMERAS    = {"high": {"index_or_path": 4}, "low": {"index_or_path": 6}}
+
+# ─── DK1 ────────────────────────────────────────────────────────────────────
+DK1_LEADER_PORT   = /dev/ttyACM0
+DK1_FOLLOWER_PORT = /dev/ttyACM1
+DK1_ROBOT_NAME    = dk1
+DK1_CAMERAS       = {"wrist": {"index_or_path": 4}}
+
+# ─── Inference ───────────────────────────────────────────────────────────────
+INFERENCE_DEVICE = cuda
+# INFERENCE_DEVICE = mps  # for Apple Silicon
+# CHUNK_SIZE = 100               # Override policy action chunk size
+# TEMPORAL_ENSEMBLE_COEFF = 0.01  # Temporal ensembling for ACT policies (0.01 typical)
+
+# ─── Modal Inference ─────────────────────────────────────────────────────────
+# See scripts/modal/README.md for one-time secret/Headscale setup.
+MODAL_REPOCH_MODEL_ID = <your-model-id>
+MODAL_INFERENCE_NAME  = modal_inference
+MODAL_ROBOT_NAME      = so101
+MODAL_CAMERAS         = {"wrist": {}}
+MODAL_GPU             = A10G
+# MODAL_SERIES        = shoulder_pan.pos,shoulder_lift.pos,...
+# MODAL_CAMERA_MAP    = {"wrist": "wrist_camera"}
+# MODAL_ARM_ID        = left right    # space-separated, for bimanual
+
+# ─── Replay ──────────────────────────────────────────────────────────────────
+# Recording session UUID for `make so101-replay` / `make modal-so101-replay`.
+SO101_REPLAY_SESSION_ID = <your-recording-session-id>
+
+# ─── Training ───────────────────────────────────────────────────────────────
+TRAIN_DATASET_ID      = <your-repoch-dataset-id>
+TRAIN_POLICY_TYPE     = act
+TRAIN_BATCH_SIZE      = 8
+TRAIN_STEPS           = 50000
+TRAIN_LOG_FREQ        = 200
+TRAIN_SAVE_FREQ       = 10000
+TRAIN_PUSH_TO_REPOCH  = true
+TRAIN_MODEL_NAME      = my_trained_model
+TRAIN_RESUME_MODEL_ID = <model-id-to-resume-from>

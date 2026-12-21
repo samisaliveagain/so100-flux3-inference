@@ -1,0 +1,40 @@
+{
+  "rotation": "90 degrees counterclockwise (left), baked into pixels",
+  "original": {
+    "duration_s": 35.317833,
+    "width": 478,
+    "height": 850,
+    "frames": 1059,
+    "video_time_base": "1/90000",
+    "audio_codec": "aac",
+    "metadata": {
+      "major_brand": "mp42",
+      "minor_version": "0",
+      "compatible_brands": "mp42isom"
+    },
+    "audio_packet_count": 1654,
+    "audio_packet_payloads_sha256": "2e26fc135dea0181d6ac1b9ea0ce72b8b4f709b0cb9f13097657d7dbe8b62a0d"
+  },
+  "output": {
+    "duration_s": 35.317833,
+    "width": 850,
+    "height": 478,
+    "frames": 1059,
+    "video_time_base": "1/90000",
+    "audio_codec": "aac",
+    "metadata": {
+      "major_brand": "isom",
+      "minor_version": "512",
+      "compatible_brands": "isomiso2avc1mp41",
+      "encoder": "Lavf61.7.100"
+    },
+    "audio_packet_count": 1654,
+    "audio_packet_payloads_sha256": "2e26fc135dea0181d6ac1b9ea0ce72b8b4f709b0cb9f13097657d7dbe8b62a0d"
+  },
+  "audio_packets_preserved_exactly": true,
+  "first_frame_mean_absolute_error_vs_left_rotation": 1.3176010847091675,
+  "first_frame_mean_absolute_error_vs_wrong_right_rotation": 108.16422271728516,
+  "original_sha256": "48d0e8f93c782ffcaa259c8e55ffc8e547efe481ac1392d2bebba03f79d810a7",
+  "output_sha256": "0f8abbb8b9b40804a53efef77ad1b3bcf1d52b89651e195a263a25936af1e8d5",
+  "output_bytes": 11878886
+}

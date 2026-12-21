@@ -1,0 +1,66 @@
+{
+  "backup": "/home/samyak/repoch-cookbook/.codex/backups/so100-calibration-20261217T170527Z",
+  "created_at_utc": "2026-12-17T17:05:27.178982+00:00",
+  "local_files": [
+    {
+      "source": "/home/samyak/.cache/huggingface/lerobot/calibration/robots/so_follower/my_follower.json",
+      "backup": "local/robots/so_follower/my_follower.json",
+      "sha256": "bd24a0e35aff74af0ea4fccb34e7b1e310a16c3cdd9b44eae23be4ac72c58782",
+      "size": 909
+    },
+    {
+      "source": "/home/samyak/.cache/huggingface/lerobot/calibration/teleoperators/so_leader/my_leader.json",
+      "backup": "local/teleoperators/so_leader/my_leader.json",
+      "sha256": "7c230f29984af211bb4f2f4c611a8beee8fde1eb7780d1149683d23bf033dbf1",
+      "size": 916
+    }
+  ],
+  "port": "/dev/serial/by-id/usb-1a86_USB_Single_Serial_575E003250-if00",
+  "expected_usb_serial": "575E003250",
+  "robot_id": "my_follower",
+  "motor_model": "sts3215",
+  "motor_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "current_hardware_read_complete": true,
+  "hardware_read_at_utc": "2026-12-17T17:05:44.499934+00:00",
+  "laptop_matches_motor_calibration": true,
+  "torque_unchanged": true,
+  "torque_all_off": true,
+  "motor_writes_performed": false,
+  "motor_motion_commanded": false,
+  "leader_motor_eeprom_read": false,
+  "previous_snapshot_matches_current": true,
+  "eeprom_backup_scope": [
+    "Homing_Offset",
+    "Min_Position_Limit",
+    "Max_Position_Limit"
+  ],
+  "eeprom_not_a_full_firmware_image": true,
+  "software": {
+    "lerobot": "0.4.4",
+    "feetech-servo-sdk": "1.0.0",
+    "pyserial": "3.5"
+  },
+  "files_sha256": {
+    "Makefile.local.reference": "5471d4375957d55755bc53af77450cae370ee057065f20a3c73fa9100457fa9d",
+    "check_calibration.py": "294e1d63f3455fd2686dabc8ee6300f565611b110088dcc86e9a0cf6187ca43b",
+    "fresh-motor-snapshot/laptop-calibration-backup.json": "bd24a0e35aff74af0ea4fccb34e7b1e310a16c3cdd9b44eae23be4ac72c58782",
+    "fresh-motor-snapshot/motor-calibration.json": "b1d0968d5210ba06d656e027eef9468c67c7fe32da29effbed186c875fdae9d7",
+    "fresh-motor-snapshot/snapshot.json": "2d9d7ccbff11bd4348912478c6e96f767a96c1c296aeb2261bef11e616544ba6",
+    "hardware-read-log.txt": "65b83dcd8791d1e66d3ddd5bb5c62de8c88390e68fbdc9e2db4598c7998b1296",
+    "lerobot-follower-calibration.json": "bd24a0e35aff74af0ea4fccb34e7b1e310a16c3cdd9b44eae23be4ac72c58782",
+    "local/robots/so_follower/my_follower.json": "bd24a0e35aff74af0ea4fccb34e7b1e310a16c3cdd9b44eae23be4ac72c58782",
+    "local/teleoperators/so_leader/my_leader.json": "7c230f29984af211bb4f2f4c611a8beee8fde1eb7780d1149683d23bf033dbf1",
+    "motor-eeprom-calibration.json": "b1d0968d5210ba06d656e027eef9468c67c7fe32da29effbed186c875fdae9d7",
+    "previous-verified-snapshot-2026-12-16/laptop-calibration-backup.json": "bd24a0e35aff74af0ea4fccb34e7b1e310a16c3cdd9b44eae23be4ac72c58782",
+    "previous-verified-snapshot-2026-12-16/motor-calibration.json": "b1d0968d5210ba06d656e027eef9468c67c7fe32da29effbed186c875fdae9d7",
+    "previous-verified-snapshot-2026-12-16/snapshot.json": "207183774546fd685c0228fd2348cce34baf9cc6b544ee7d42680991815ddfbf",
+    "read_motor_calibration.py": "e4cf9e1d7b1a654c51071f503474a3ed927f20be16bfecf20e328fee2612667d"
+  }
+}
