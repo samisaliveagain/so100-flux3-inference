@@ -8,10 +8,10 @@ the demonstration I selected to share with this setup. This is a qualitative
 result, not a measured success rate or a claim that this checkpoint is best
 across different placements.
 
-[![Watch the rotated demonstration](media/demo-preview.png)](media/so100-flux3-step9500-demo.mp4)
+https://github.com/user-attachments/assets/be2d5465-cb53-4b53-ac72-1741ef22151b
 
-[Watch / download the full video](https://github.com/samisaliveagain/so100-flux3-inference/raw/refs/heads/main/media/so100-flux3-step9500-demo.mp4)
-— 35.32 seconds, rotated 90° left, original audio preserved.
+35.32 seconds, rotated 90° left, original audio preserved. The inline player
+uses a smaller full-length copy; the [higher-quality MP4 remains available](https://github.com/samisaliveagain/so100-flux3-inference/raw/refs/heads/main/media/so100-flux3-step9500-demo.mp4).
 
 ## Model and dataset
 

@@ -1,0 +1,14 @@
+{
+  "attachment_url": "https://github.com/user-attachments/assets/be2d5465-cb53-4b53-ac72-1741ef22151b",
+  "attachment_kind": "GitHub native video attachment",
+  "full_duration_s": 35.317833,
+  "optimized_copy_bytes": 5739968,
+  "optimized_copy_sha256": "81529e91e280af1d0da7564763f2eefc2eaa8619fab25560333b1c7c9a9c2c31",
+  "video_frames": 1059,
+  "width": 850,
+  "height": 478,
+  "audio_packets_preserved": true,
+  "h264_crf": 24,
+  "github_markdown_renderer_video_player_verified": true,
+  "higher_quality_repo_video": "media/so100-flux3-step9500-demo.mp4"
+}
