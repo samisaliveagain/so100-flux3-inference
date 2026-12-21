@@ -165,5 +165,3 @@ correction does not rewind a chunk. This affects timing, not the learned targets
 or calibration. See `runtime/guides/so100_clock_handling.md` for the original
 investigation; references to private workspace logs are historical provenance.
 
-The disabled relay in `extras/approach_offset/` is experimental and has no fitted
-correction. It is not part of this documented inference wiring.

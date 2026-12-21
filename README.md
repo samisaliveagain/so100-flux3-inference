@@ -33,8 +33,7 @@ The BFL base policy and shared encoders are separate dependencies.
 | `calibration/so100-2026-12-17/` | Exact local calibration files, fresh six-motor EEPROM calibration readback, checksums and restore notes |
 | `docs/` | Hardware, setup, inference, recording and checkpoint details |
 | `media/` | Rotated demonstration and preview |
-| `extras/approach_offset/` | Disabled experimental correction relay; outside the documented inference route |
-| `provenance/` | Source revision, file hashes, settings and video verification |
+| [`provenance/`](provenance/README.md) | Source revision, file hashes, settings and video verification |
 | `tools/` | CPU video-rotation helper |
 
 ## How I ran inference
